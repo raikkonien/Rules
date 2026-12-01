@@ -96,7 +96,7 @@ DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
 
 #Kiro
-DOMAIN-SUFFIX,kiro,dev
+DOMAIN-SUFFIX,kiro.dev
 
 # >> Other AI / Developer Tools
 DOMAIN-SUFFIX,factory.ai
