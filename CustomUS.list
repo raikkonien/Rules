@@ -1,5 +1,6 @@
 #United States
 # 域名后缀匹配
+DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,tradingview.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,stripecdn.com
@@ -44,4 +45,3 @@ DOMAIN-SUFFIX,adblockplus.org
 DOMAIN-SUFFIX,cleanmymac.com
 DOMAIN-SUFFIX,moonlock.com
 DOMAIN-SUFFIX,wiley.com
-DOMAIN-SUFFIX,x.com
